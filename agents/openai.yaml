@@ -1,0 +1,13 @@
+interface:
+  display_name: 市场调研官
+  short_description: 从自然语言需求确定研究主线，核查市场证据、真实交易和认知盲区
+  default_prompt: 用 $investigate-market 调研我想了解的市场，遇到会改变报告的方向先和我对齐，再给出可核查的结论。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
